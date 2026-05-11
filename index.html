@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+<link rel="stylesheet" type="text/css" href="styles.css"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/x-icon" href="./assets/favico/default.ico">
+</head>
+<body class="custom-cursor">
+
+  <!-- Terminal Window -->
+  <div id="terminal" class="custom-cursor">
+    <div id="terminal-header">
+      <div id="terminal-buttons">
+        <!-- Terminal Control Buttons -->
+        <div class="terminal-button" id="close-button"></div> <!-- Close button -->
+        <div class="terminal-button" id="minimize-button"></div> <!-- Minimize button -->
+        <div class="terminal-button" id="maximize-button"></div> <!-- Maximize button -->
+      </div>
+    </div>
+    <div id="terminal-content">
+      <p id="terminal-text"></p> <!-- Terminal text content -->
+    </div>
+  </div>
+  <!-- Background Elements -->
+  <div id="video-background">
+    <video autoplay muted loop id="myVideo"> <!-- Video background -->
+      <source src="./assets/back/default.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+      <div id="audio-background">
+      <audio autoplay loop id="myAudio"> <!-- Audio background -->
+        <source src="./assets/music/default.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+    <div id="blurred-box">
+      <img id="profile-picture" src="./assets/pfp/default.jpg" alt="Profile Picture">
+      <img id="avatar-frame" src="" alt="Avatar Frame">
+      <p id="username" style="color: white; font-weight: bold; font-size: large;">Raymond Xiang</p> <!-- Username -->
+      <!-- User Description -->
+      <div class="user-description">
+        <p id="user-description" style="color: white;">Raymond Xiang was born in Colorado Springs, Colorado, to parents who immigrated from China. He was raised in the small town of Florence, where he spent his childhood and completed his high school education.
+
+From an early age, Raymond developed discipline and creativity through piano, which he studied from elementary school through high school. He was also active in athletics, participating in wrestling and track during his school years.
+
+He discovered a passion for technology early in life, which became more hands-on when he built his own gaming computer in middle school. This experience helped shape his growing interest in engineering and problem-solving.
+
+After graduating high school, Raymond took a gap year to study in Japan, gaining valuable cultural experience and independence.
+
+He is currently attending Arapahoe Community College, working toward completing his prerequisites for a degree in robotics engineering, with plans to transfer to a four-year university. Alongside his studies, he works part-time at a gym, balancing academics with professional responsibility. Raymond has a strong passion for mathematics, having exceeded standard requirements and continuing to pursue advanced-level coursework to support his future in engineering.</p>
+      </div>
+      <!-- Links -->
+      <div class="links">
+
+        <a href="https://www.linkedin.com/in/raymond-xiang-a57011275/" target="_blank">
+          <i class="fab fa-linkedin"></i>
+
+        </a> 
+        <a href="https://github.com/RaymondXiang1" target="_blank">
+          <i class="fab fa-github"></i> 
+        </a> 
+
+        <a href="https://raymond-xiangs-portfolio.webflow.io/" target="_blank" class="blog-link">
+  Blog
+</a>
+	<a href="https://cccs-my.sharepoint.com/:w:/r/personal/rxiang_student_cccs_edu/Documents/Raymond%20Xiang%20White%20paper.docx?d=we71812601c854243bc157bb59220047b&csf=1&web=1&e=QGGFO9" target="_blank" class="White Paper-link">
+  White Paper
+</a>
+
+	<a href="https://cccs-my.sharepoint.com/:w:/r/personal/rxiang_student_cccs_edu/Documents/ultimate%204x4.docx?d=w33231785a10b44c48df1f3db92f9a99a&csf=1&web=1&e=Vtma5B" target="_blank" class="Manual-link">
+  Manual
+</a>
+
+	<a href="./assets/resume/resumeRaymond.pdf"
+   download="Raymond_Xiang_Resume.pdf"
+   class="Resume-link">
+   Resume
+</a>
+		
+        </a> 
+      </div>
+    </div>
+  </div>
+  <script src="./assets/js/script.js"></script> <!-- Script for functionality -->
+  <script src="./assets/js/title.js"></script> <!-- Script for title functionality -->
+  <script src="./assets/js/discord.js"></script> <!-- Script for discord functionality -->
+</body>
+</html>
